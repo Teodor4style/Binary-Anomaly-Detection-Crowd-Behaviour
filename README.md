@@ -106,13 +106,13 @@ This is important because anomaly detection often requires balancing false alarm
 Binary-Anomaly-Detection-Crowd-Behaviour/
 │
 ├── notebooks/
-│   └── final_project_notebook.ipynb
+│   └── Final Jupyter notebook with full project code
 │
 ├── reports/
-│   ├── project_report.pdf
-│   ├── project_report.docx
-│   ├── latex/
-│   └── presentation/
+│   ├── Full project report in PDF format
+│   ├── Full project report in DOCX format
+│   ├── LaTeX project ZIP
+│   └── PowerPoint presentation
 │
 ├── figures/
 │   ├── project_pipeline_diagram_redesigned.png
@@ -157,7 +157,7 @@ Expected dataset characteristics used in this project:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Binary-Anomaly-Detection-Crowd-Behaviour.git
+git clone https://github.com/Teodor4style/Binary-Anomaly-Detection-Crowd-Behaviour.git
 cd Binary-Anomaly-Detection-Crowd-Behaviour
 ```
 
