@@ -1,0 +1,54 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Environment variables and secrets
+.env
+*.env
+
+# Dataset folders
+data/
+dataset/
+datasets/
+UCSD_Anomaly_Dataset/
+UCSDped1/
+UCSDped2/
+
+# Large video and archive files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.rar
+*.tar
+*.tar.gz
+*.7z
+
+# Generated temporary files
+tmp/
+temp/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# Python build files
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,17 @@
+Feature Group,Feature
+Frame differencing,diff_mean
+Frame differencing,diff_std
+Frame differencing,moving_pixel_ratio
+Optical flow,avg_active_flow
+Optical flow,flow_p95
+Optical flow,flow_p99
+Optical flow,max_active_flow
+Optical flow,active_flow_ratio
+Optical flow,flow_variance
+Optical flow,direction_irregularity
+Optical flow,avg_active_flow_change1
+Blob analysis,blob_count
+Blob analysis,largest_blob_area_ratio
+Blob analysis,fastest_blob_mean_flow
+Blob analysis,fastest_blob_p95_flow
+Blob analysis,fastest_blob_max_flow

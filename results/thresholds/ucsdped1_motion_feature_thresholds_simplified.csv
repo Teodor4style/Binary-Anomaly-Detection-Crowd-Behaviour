@@ -1,0 +1,17 @@
+feature,quantile,threshold,calibration_exceedance_rate,validation_exceedance_count,validation_total_count,validation_exceedance_rate,reason
+active_flow_ratio,0.99,0.37105095202638017,0.009864135492276195,0,1393,0.0,unusually large percentage of pixels with optical flow
+avg_active_flow,0.99,1.0049181222915644,0.010050251256281407,2,1393,0.0014357501794687725,unusually high average motion speed
+avg_active_flow_change1,0.999,0.6310566613673717,0.0011166945840312675,0,1393,0.0,unusually sudden change in motion intensity
+blob_count,0.99,9.0,0.005211241392145915,0,1393,0.0,unusually high number of moving regions
+diff_mean,0.999,2.9480719072439068,0.0011166945840312675,0,1393,0.0,unusually high average pixel change
+diff_std,0.999,8.737010938439939,0.0011166945840312675,0,1393,0.0,unusually high variation in pixel change
+direction_irregularity,0.99,0.9725703811645507,0.010050251256281407,15,1393,0.010768126346015794,unusually irregular motion direction
+fastest_blob_max_flow,0.999,10.27262068176254,0.0011166945840312675,0,1393,0.0,unusually high maximum motion inside the fastest blob
+fastest_blob_mean_flow,0.99,4.020338783264139,0.010050251256281407,12,1393,0.008614501076812634,unusually high average motion inside the fastest blob
+fastest_blob_p95_flow,0.99,5.553504619598378,0.010050251256281407,8,1393,0.00574300071787509,unusually high strong motion inside the fastest blob
+flow_p95,0.99,2.9417599582672116,0.010050251256281407,5,1393,0.003589375448671931,unusually high strong-motion level
+flow_p99,0.99,4.824307327270498,0.010050251256281407,13,1393,0.00933237616654702,unusually high very-strong-motion level
+flow_variance,0.999,3.5131917114257587,0.0011166945840312675,0,1393,0.0,unusually high variation in motion strength
+largest_blob_area_ratio,0.99,0.009360706307839592,0.009678019728270985,0,1393,0.0,unusually large connected moving region
+max_active_flow,0.999,11.381508522033686,0.0011166945840312675,0,1393,0.0,unusually high maximum motion speed
+moving_pixel_ratio,0.99,0.020104244229337303,0.009864135492276195,0,1393,0.0,unusually large percentage of visibly moving pixels

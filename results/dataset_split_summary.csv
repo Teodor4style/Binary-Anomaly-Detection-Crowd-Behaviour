@@ -1,0 +1,11 @@
+Item,Value
+Training sequences,34
+Testing sequences,36
+Frames per sequence,200
+Feature rows per sequence,199
+Training feature rows,6766
+Testing feature rows,7164
+Calibration rows,5373
+Validation rows,1393
+Test normal frames,3131
+Test anomaly frames,4033
