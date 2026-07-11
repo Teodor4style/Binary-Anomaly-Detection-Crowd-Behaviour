@@ -154,6 +154,8 @@ Expected dataset characteristics used in this project:
 
 ## How to Run the Project
 
+> Note: If GitHub does not render the notebook preview correctly, please download the notebook and open it locally with Jupyter Notebook, VS Code, or Google Colab.
+
 ### 1. Clone the repository
 
 ```bash
